@@ -1,11 +1,18 @@
 # The Learning Garden
 
 A screen-free, hands-on interactive learning board for high-needs nonverbal and low-verbal learners.
-See [PROPOSAL.md](PROPOSAL.md) for the full project proposal.
+See [PROPOSAL.md](docs/PROPOSAL.md) for the full project proposal.
 
-> **Status: design and early prototyping.** This is my senior capstone project at BYU-Idaho (Fall 2026). Right now this repo holds the design documentation and diagrams. Code, wiring, and build photos will be added as the project is built.
+> **Status: design and early prototyping.** This is my senior capstone project at BYU-Idaho (Fall 2026). Right now this repo holds the design documentation, diagrams, and Arduino code. Wiring and build photos will be added as the project is built.
 
 ## Latest updates
+
+### Nov 14, 2026
+This week, I reorganized my code. I also added some new RFID tag IDs and made a function for the lights to "dance."
+
+<a href="https://youtu.be/0f9313y-U34">
+  <img src="https://img.youtube.com/vi/0f9313y-U34/mqdefault.jpg" alt="Watch the Nov 14 update" width="150">
+</a>
 
 ### Nov 7, 2026
 A working 3D printed prototype! (far from perfect, but it works)
@@ -19,13 +26,6 @@ Sorting out how to get the RFID tag to work.
 
 <a href="https://youtu.be/TxLIVVQZb2c">
   <img src="https://img.youtube.com/vi/TxLIVVQZb2c/mqdefault.jpg" alt="Watch the Oct 24 update" width="150">
-</a>
-
-### Oct 17, 2026
-Added speaker and servo reactions to RFID tags.
-
-<a href="https://youtu.be/CA70ZP8VUEM">
-  <img src="https://img.youtube.com/vi/CA70ZP8VUEM/mqdefault.jpg" alt="Watch the Oct 17 update" width="150">
 </a>
 
 See [all updates](UPDATES.md) for the full build history.
@@ -112,9 +112,11 @@ The design decisions behind these diagrams are my own. I used Claude Code to hel
 ```
 the-learning-garden/
 ├── README.md
-├── diagrams/     design and wiring diagrams
-├── docs/         proposal and requirements documents (coming)
-└── firmware/     Arduino code (coming)
+├── UPDATES.md               full build history
+├── the_learning_garden/     main Arduino code
+├── arduino/                 earlier test sketches
+├── diagrams/                design and wiring diagrams
+└── docs/                    project proposal
 ```
 
 ## About me
