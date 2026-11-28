@@ -2,6 +2,13 @@
 
 Every progress update on [The Learning Garden](README.md), newest first. The [README](README.md) shows only the latest few.
 
+### Nov 28, 2026
+Updates to the 3D printed components.
+
+<a href="https://youtu.be/SR5ST5xmh6E">
+  <img src="https://img.youtube.com/vi/SR5ST5xmh6E/mqdefault.jpg" alt="Watch the Nov 28 update" width="150">
+</a>
+
 ### Nov 14, 2026
 This week, I reorganized my code. I also added some new RFID tag IDs and made a function for the lights to "dance."
 
