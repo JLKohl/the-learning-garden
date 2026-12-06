@@ -2,6 +2,13 @@
 
 Every progress update on [The Learning Garden](README.md), newest first. The [README](README.md) shows only the latest few.
 
+### Dec 5, 2026
+Everything broke.
+
+<a href="https://youtu.be/efE2bTDgmDA">
+  <img src="https://img.youtube.com/vi/efE2bTDgmDA/mqdefault.jpg" alt="Watch the Dec 5 update" width="150">
+</a>
+
 ### Nov 28, 2026
 Updates to the 3D printed components.
 

@@ -7,6 +7,13 @@ See [PROPOSAL.md](docs/PROPOSAL.md) for the full project proposal.
 
 ## Latest updates
 
+### Dec 5, 2026
+Everything broke.
+
+<a href="https://youtu.be/efE2bTDgmDA">
+  <img src="https://img.youtube.com/vi/efE2bTDgmDA/mqdefault.jpg" alt="Watch the Dec 5 update" width="150">
+</a>
+
 ### Nov 28, 2026
 Updates to the 3D printed components.
 
@@ -19,13 +26,6 @@ This week, I reorganized my code. I also added some new RFID tag IDs and made a 
 
 <a href="https://youtu.be/0f9313y-U34">
   <img src="https://img.youtube.com/vi/0f9313y-U34/mqdefault.jpg" alt="Watch the Nov 14 update" width="150">
-</a>
-
-### Nov 7, 2026
-A working 3D printed prototype! (far from perfect, but it works)
-
-<a href="https://youtu.be/hQddRAxuPW8">
-  <img src="https://img.youtube.com/vi/hQddRAxuPW8/mqdefault.jpg" alt="Watch the Nov 7 update" width="150">
 </a>
 
 See [all updates](UPDATES.md) for the full build history.
