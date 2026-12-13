@@ -2,6 +2,13 @@
 
 Every progress update on [The Learning Garden](README.md), newest first. The [README](README.md) shows only the latest few.
 
+### Dec 12, 2026
+Still a work in progress.
+
+<a href="https://youtu.be/m2cLCVzhrEo">
+  <img src="https://img.youtube.com/vi/m2cLCVzhrEo/mqdefault.jpg" alt="Watch the Dec 12 update" width="150">
+</a>
+
 ### Dec 5, 2026
 Everything broke.
 

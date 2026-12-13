@@ -7,6 +7,13 @@ See [PROPOSAL.md](docs/PROPOSAL.md) for the full project proposal.
 
 ## Latest updates
 
+### Dec 12, 2026
+Still a work in progress.
+
+<a href="https://youtu.be/m2cLCVzhrEo">
+  <img src="https://img.youtube.com/vi/m2cLCVzhrEo/mqdefault.jpg" alt="Watch the Dec 12 update" width="150">
+</a>
+
 ### Dec 5, 2026
 Everything broke.
 
@@ -19,13 +26,6 @@ Updates to the 3D printed components.
 
 <a href="https://youtu.be/SR5ST5xmh6E">
   <img src="https://img.youtube.com/vi/SR5ST5xmh6E/mqdefault.jpg" alt="Watch the Nov 28 update" width="150">
-</a>
-
-### Nov 14, 2026
-This week, I reorganized my code. I also added some new RFID tag IDs and made a function for the lights to "dance."
-
-<a href="https://youtu.be/0f9313y-U34">
-  <img src="https://img.youtube.com/vi/0f9313y-U34/mqdefault.jpg" alt="Watch the Nov 14 update" width="150">
 </a>
 
 See [all updates](UPDATES.md) for the full build history.
