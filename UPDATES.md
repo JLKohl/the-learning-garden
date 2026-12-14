@@ -2,6 +2,13 @@
 
 Every progress update on [The Learning Garden](README.md), newest first. The [README](README.md) shows only the latest few.
 
+### Dec 14, 2026
+And we have life! The garden is officially alive.
+
+<a href="https://youtube.com/shorts/nAI0TyDH4hY">
+  <img src="https://img.youtube.com/vi/nAI0TyDH4hY/mqdefault.jpg" alt="Watch the Dec 14 update" width="150">
+</a>
+
 ### Dec 12, 2026
 Still a work in progress.
 

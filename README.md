@@ -7,6 +7,13 @@ See [PROPOSAL.md](docs/PROPOSAL.md) for the full project proposal.
 
 ## Latest updates
 
+### Dec 14, 2026
+And we have life! The garden is officially alive.
+
+<a href="https://youtube.com/shorts/nAI0TyDH4hY">
+  <img src="https://img.youtube.com/vi/nAI0TyDH4hY/mqdefault.jpg" alt="Watch the Dec 14 update" width="150">
+</a>
+
 ### Dec 12, 2026
 Still a work in progress.
 
@@ -19,13 +26,6 @@ Everything broke.
 
 <a href="https://youtu.be/efE2bTDgmDA">
   <img src="https://img.youtube.com/vi/efE2bTDgmDA/mqdefault.jpg" alt="Watch the Dec 5 update" width="150">
-</a>
-
-### Nov 28, 2026
-Updates to the 3D printed components.
-
-<a href="https://youtu.be/SR5ST5xmh6E">
-  <img src="https://img.youtube.com/vi/SR5ST5xmh6E/mqdefault.jpg" alt="Watch the Nov 28 update" width="150">
 </a>
 
 See [all updates](UPDATES.md) for the full build history.
