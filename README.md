@@ -8,7 +8,7 @@ See [PROPOSAL.md](docs/PROPOSAL.md) for the full project proposal.
 ## Latest updates
 
 ### Dec 14, 2026
-And we have life! The garden is officially alive.
+And we have life! The garden is officially alive(well some of it anyway)
 
 <a href="https://youtube.com/shorts/nAI0TyDH4hY">
   <img src="https://img.youtube.com/vi/nAI0TyDH4hY/mqdefault.jpg" alt="Watch the Dec 14 update" width="150">
